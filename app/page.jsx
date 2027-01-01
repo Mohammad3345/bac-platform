@@ -17,7 +17,7 @@ return <div>
 <b className="text-blue-700">📚 البكالوريا</b>
 <button onClick={()=>nav('dashboard')}>الرئيسية</button>
 <button onClick={()=>nav('subjects')}>المواد</button>
-<button onClick={()=>nav('mistakes')}>الأخطاء</button>
+<button onClick={()=>nav('mistakes')}>الأخطاء</button><a href='/exam' className='bg-purple-600 text-white px-2 py-1 rounded text-xs'>امتحان AI</a><a href='/admin' className='bg-gray-800 text-white px-2 py-1 rounded text-xs'>أدمن</a>
 <div className="flex-1"/>
 <span>{user.name}</span>
 <button className="text-red-600" onClick={async()=>{await api('auth/logout','POST');setUser(null);setV('login');}}>خروج</button>
